@@ -8,6 +8,9 @@
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)
 
 ## Project Overview / プロジェクト概要
+
+> **Technical Deep Dive / 技術解説記事:** Full architectural walkthrough and benchmark analysis available on [Medium](https://medium.com/@dario.dramis1999/building-an-end-to-end-genomic-data-pipeline-with-python-sql-and-tensorflow-ce2ba8f5eccd).
+
 This Proof of Concept (PoC) demonstrates an end-to-end data engineering and machine learning pipeline designed for genomic sequence validation and binary classification. The architecture simulates raw clinical environments, executes pipeline stress testing through structured anomaly injection, implements constraint-based data cleansing using Python (Pandas), normalizes data into a relational database schema (3NF SQLite), and trains deep neural networks (MLP) to evaluate categorical classification convergence based on a deterministic evolutionary signal (the TATA-box consensus motif).
 
 ---
@@ -52,6 +55,7 @@ Upon execution, the automated runtime synchronizes and exports the following dep
 ---
 
 ## Setup and Execution / 実行手順
+### Method A: Local Python Environment / ローカルPython環境
 1. Clone this repository to your production workspace environment.
 2. Verify you have your system dependencies ready and run the package manifest installation:
    ```bash
